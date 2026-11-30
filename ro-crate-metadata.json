@@ -413,6 +413,13 @@
             "url": "https://github.com/priyanka-surana"
         },
         {
+            "@id": "https://orcid.org/0000-0001-8293-4816",
+            "@type": "Person",
+            "affiliation": "Wellcome Sanger Institute",
+            "name": "Walters-Brown, Tom",
+            "url": "https://github.com/tbrown91"
+        },
+        {
             "@id": "https://orcid.org/0000-0003-1658-1762",
             "@type": "Person",
             "affiliation": "Wellcome Sanger Institute",
